@@ -17894,5 +17894,93 @@
     "youtube_uploaded": true,
     "youtube_video_id": "NuTVF8-9f3U",
     "youtube_url": "https://youtube.com/watch?v=NuTVF8-9f3U"
+  },
+  {
+    "asin": "B0C36WXGP1",
+    "title": "Linkind Matter Smart Plug, Work with Apple Home, Alexa, Siri, Google Home",
+    "price": "$32.99",
+    "rating": "0.0",
+    "reviews_count": "3117",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0C36WXGP1&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B0C36WXGP1?tag=amazingcoolfinds-20",
+    "category": "Smart Home",
+    "commission": 0.03,
+    "selection_score": 75,
+    "selection_reasoning": "This product is priced at $32.99, which is above the $30 threshold. It has a decent number of reviews (3117), but lacks a rating and Prime availability. The commission rate is 3%, which is low, but the score reflects its potential based on price and reviews.",
+    "images": [
+      "https://m.media-amazon.com/images/I/71vGqr0ZxVL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61D7XG5naIL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61EFBpcxH1L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61uRO-SLa+L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51Efbscio0L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61kKeUN47eL._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B0C36WXGP1?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0C36WXGP1",
+      "scroll_target": "product-B0C36WXGP1",
+      "full_url": "https://amazing-cool-finds.com/#product-B0C36WXGP1"
+    },
+    "processed_at": "2026-12-08T23:29:29.847680",
+    "script": {
+      "title": "Unlock Your Smart Home Potential!",
+      "narration": "Does your home feel stuck in the past? The Linkind Matter Smart Plug transforms any device into a smart one, letting you control everything with just your voice! Imagine the convenience of hands-free living \u2014 it\u2019s like having a personal assistant! Link is in the first comment!",
+      "hashtags": [
+        "#SmartHome",
+        "#Linkind",
+        "#HomeAutomation",
+        "#TechGadgets",
+        "#HomeImprovement"
+      ]
+    },
+    "voice_path": "assets/B0C36WXGP1_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "V1jB3EkGdHc",
+    "youtube_url": "https://youtube.com/watch?v=V1jB3EkGdHc"
+  },
+  {
+    "asin": "B08731J1L4",
+    "title": "Govee Smart Plug, WiFi Outlet Compatible with Alexa & Google Assts, 4 pcs",
+    "price": "$31.99",
+    "rating": "0.0",
+    "reviews_count": "14237",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B08731J1L4&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B08731J1L4?tag=amazingcoolfinds-20",
+    "category": "Smart Home",
+    "commission": 0.03,
+    "selection_score": 70,
+    "selection_reasoning": "This product is priced at $31.99 and has a good number of reviews (14237). However, it also lacks a rating and Prime availability. The commission rate is 3%, which is low, but the score is based on its price and popularity.",
+    "images": [
+      "https://m.media-amazon.com/images/I/51wdsa8jwnL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51Rx97PNZlL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61MuErhykXL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/310tVwCQrVL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41b3vqK7PYL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/411YIYMeg0L._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B08731J1L4?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B08731J1L4",
+      "scroll_target": "product-B08731J1L4",
+      "full_url": "https://amazing-cool-finds.com/#product-B08731J1L4"
+    },
+    "processed_at": "2026-12-08T23:29:40.470917",
+    "script": {
+      "title": "Transform Your Home with Smart Convenience!",
+      "narration": "Does waiting for your coffee to brew drive you crazy? With the Govee Smart Plug, just say 'Alexa, turn on the coffee maker!' Instant coffee, zero hassle. It\u2019s sleek, reliable, and effortlessly fits into your smart home. Link is in the first comment!",
+      "hashtags": [
+        "#SmartHome",
+        "#Govee",
+        "#LifeHacks",
+        "#HomeAutomation",
+        "#TechGadgets"
+      ]
+    },
+    "voice_path": "assets/B08731J1L4_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "3Byxvl7VI6w",
+    "youtube_url": "https://youtube.com/watch?v=3Byxvl7VI6w"
   }
 ]
