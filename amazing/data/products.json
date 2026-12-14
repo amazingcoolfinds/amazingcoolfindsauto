@@ -18108,5 +18108,47 @@
     "youtube_uploaded": true,
     "youtube_video_id": "ik1wSs0pZmo",
     "youtube_url": "https://youtube.com/watch?v=ik1wSs0pZmo"
+  },
+  {
+    "asin": "B0BMLFZ4CP",
+    "title": "SwitchBot Blind Tilt Motorized Blinds - Smart Electric Blinds, Automatic Blind Opener and Closer, Solar Powered, Light Sensing Control, Add Hub Mini to Make it Compatible with Alexa & Google Home",
+    "price": "$59.99",
+    "rating": "0.0",
+    "reviews_count": "1479",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0BMLFZ4CP&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B0BMLFZ4CP?tag=amazingcoolfinds-20",
+    "category": "Smart Home",
+    "commission": 0.03,
+    "images": [
+      "https://m.media-amazon.com/images/I/61kpRtr6bbL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61CY9sB7OwL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61o3X+52WUL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61kpRtr6bbL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61z5n28fx9L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61kNgrsiCEL._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B0BMLFZ4CP?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0BMLFZ4CP",
+      "scroll_target": "product-B0BMLFZ4CP",
+      "full_url": "https://amazing-cool-finds.com/#product-B0BMLFZ4CP"
+    },
+    "processed_at": "2026-12-14T03:41:03.696298",
+    "script": {
+      "title": "Transform Your Space with Smart Blinds!",
+      "narration": "Does waking up to bright sunlight drive you crazy? SwitchBot's solar-powered blinds automatically tilt to control light, making every morning a breeze! Imagine silky smooth adjustments without lifting a finger. Upgrade your smart home game effortlessly! Link is in the first comment!",
+      "hashtags": [
+        "#SmartHome",
+        "#HomeAutomation",
+        "#HomeImprovement",
+        "#TechGadgets",
+        "#SwitchBot"
+      ]
+    },
+    "voice_path": "assets/B0BMLFZ4CP_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "KG-xHu_WX00",
+    "youtube_url": "https://youtube.com/watch?v=KG-xHu_WX00"
   }
 ]
