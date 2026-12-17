@@ -18235,5 +18235,49 @@
     "youtube_uploaded": true,
     "youtube_video_id": "TRibM8E5X9Y",
     "youtube_url": "https://youtube.com/watch?v=TRibM8E5X9Y"
+  },
+  {
+    "asin": "B0FBNTVKSH",
+    "title": "Handbag Candle in GiftBox - Air Wax - Designer-Inspired Luxury Gifts for Women - Birthday Gift for Women - Unique Gift for Her - Bougie Gifts for Girlfriend - Luxury Home Decor",
+    "price": "$59.99",
+    "rating": "0.0",
+    "reviews_count": "88",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0FBNTVKSH&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B0FBNTVKSH?tag=amazingcoolfinds-20",
+    "category": "Quiet Luxury",
+    "commission": 0.04,
+    "selection_score": 70,
+    "selection_reasoning": "This product is priced at $59.99 and has 88 reviews. It lacks a rating and Prime availability, but it is a designer-inspired luxury item, which aligns with the 'Quiet Luxury' theme.",
+    "images": [
+      "https://m.media-amazon.com/images/I/41xugmrrJzL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51q3pvy8pIL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41UHYf1zZ9L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51OWrOTvYcL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/5117WYfh-AL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41FzRmITBvL._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B0FBNTVKSH?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0FBNTVKSH",
+      "scroll_target": "product-B0FBNTVKSH",
+      "full_url": "https://amazing-cool-finds.com/#product-B0FBNTVKSH"
+    },
+    "processed_at": "2026-12-17T05:32:04.650521",
+    "script": {
+      "title": "The Ultimate Luxury Gift for Her!",
+      "narration": "POV: You just discovered the handbag candle that transforms your space! With its exquisite scent and designer-inspired elegance, it\u2019s like having a piece of art that smells divine. Elevate your home decor game! Link is in the first comment!",
+      "hashtags": [
+        "LuxuryGifts",
+        "HomeDecor",
+        "GiftIdeas",
+        "CandleLovers",
+        "BougieFinds"
+      ]
+    },
+    "voice_path": "assets/B0FBNTVKSH_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "VT3ulxFHa1U",
+    "youtube_url": "https://youtube.com/watch?v=VT3ulxFHa1U"
   }
 ]
