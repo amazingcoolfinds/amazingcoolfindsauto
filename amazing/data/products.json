@@ -18845,5 +18845,49 @@
     "youtube_uploaded": true,
     "youtube_video_id": "xbLJLR3ujbE",
     "youtube_url": "https://youtube.com/watch?v=xbLJLR3ujbE"
+  },
+  {
+    "asin": "B0G427DXZB",
+    "title": "ALASTIN Skincare Restorative Neck Complex Firming Cream (1.7 oz)",
+    "price": "$158.00",
+    "rating": "0.0",
+    "reviews_count": "72",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0G427DXZB&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B0G427DXZB?tag=amazingcoolfinds-20",
+    "category": "Beauty & Glow",
+    "commission": 0.1,
+    "selection_score": 70,
+    "selection_reasoning": "This product is priced at $158 and has a reasonable number of reviews. However, it lacks a rating and Prime availability, which may hinder its conversion potential. Still, its price point offers good profit potential.",
+    "images": [
+      "https://m.media-amazon.com/images/I/71BP0OIoGJL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71BayYM1piL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71cgWpe1JKL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81Oaw9daEwL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71V4+FVrzQL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/713WjWV4jdL._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B0G427DXZB?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0G427DXZB",
+      "scroll_target": "product-B0G427DXZB",
+      "full_url": "https://amazing-cool-finds.com/#product-B0G427DXZB"
+    },
+    "processed_at": "2026-12-20T17:09:59.500083",
+    "script": {
+      "title": "Unlock Your Skin's Secret Weapon!",
+      "narration": "Does your neck feel neglected? This ALASTIN Restorative Neck Complex is a game changer! With its silky smooth texture, it firms and revitalizes, giving you that youthful glow. Say goodbye to sagging skin and hello to confidence! Link is in the first comment!",
+      "hashtags": [
+        "SkincareRoutine",
+        "NeckCare",
+        "BeautyGoals",
+        "GlowUp",
+        "FirmingCream"
+      ]
+    },
+    "voice_path": "assets/B0G427DXZB_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "zsy8ZOjeEBQ",
+    "youtube_url": "https://youtube.com/watch?v=zsy8ZOjeEBQ"
   }
 ]
