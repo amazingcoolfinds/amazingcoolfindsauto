@@ -1,43 +1,5 @@
 [
   {
-    "asin": "B0D848YHDT",
-    "title": "SONOFF NSPanel Pro 120 Smart Control Panel",
-    "price": "$129.90",
-    "rating": "0.0",
-    "reviews_count": "80",
-    "category": "Smart Home",
-    "images": [
-      "https://m.media-amazon.com/images/I/61LECu2Nn3L._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/61pC3hJ4z8L._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/71Vrzf4IyML._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/61TXusxLOyL._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/61TK8JdT4oL._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/71GS3rh2xKL._SL1500_.jpg"
-    ],
-    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0D848YHDT&MarketPlace=US&ID=AsinImage",
-    "bullets": [],
-    "affiliate_url": "https://www.amazon.com/dp/B0D848YHDT?tag=amazingcoolfinds-20",
-    "processed_at": "2026-11-11T19:31:05.198542",
-    "website_link": {
-      "link": "https://amazing-cool-finds.com/#product-B0D848YHDT",
-      "scroll_target": "product-B0D848YHDT",
-      "full_url": "https://amazing-cool-finds.com/#product-B0D848YHDT"
-    },
-    "script": {
-      "title": "The Smart Home Revolution Begins Here!",
-      "narration": "Does your smart home feel chaotic? The SONOFF NSPanel Pro 120 transforms your entire setup with silky smooth controls and stunning design. Imagine controlling everything at your fingertips! It\u2019s the ultimate upgrade for your space. Link is in the first comment!",
-      "hashtags": [
-        "#SmartHome",
-        "#HomeAutomation",
-        "#TechGadgets",
-        "#SONOFF",
-        "#Innovation"
-      ]
-    },
-    "youtube_video_id": "EZZQBckXbIk",
-    "youtube_url": "https://youtube.com/watch?v=EZZQBckXbIk"
-  },
-  {
     "asin": "B0C1CL2MV3",
     "title": "Eve Energy (Matter) 2-Pack - Smart Plug & Power Meter",
     "price": "$69.95",
@@ -3777,5 +3739,43 @@
     },
     "youtube_video_id": "05EYyoqaAIw",
     "youtube_url": "https://youtube.com/watch?v=05EYyoqaAIw"
+  },
+  {
+    "asin": "B0H3W9X3BF",
+    "title": "Drunk Elephant Bespoke Radiance Kit - Vitamin C Serum & Protini Gift Set",
+    "price": "$99.00",
+    "rating": "0.0",
+    "reviews_count": "35",
+    "category": "Beauty & Glow",
+    "images": [
+      "https://m.media-amazon.com/images/I/41+5eBJWELL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41Ha-lnlb0L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41Gh1qXUXXL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41hYTs8UMaL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41dGUsD9L7L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41LKilMJBCL._SL1500_.jpg"
+    ],
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0H3W9X3BF&MarketPlace=US&ID=AsinImage",
+    "bullets": [],
+    "affiliate_url": "https://www.amazon.com/dp/B0H3W9X3BF?tag=amazingcoolfinds-20",
+    "processed_at": "2026-12-23T18:56:45.087384",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0H3W9X3BF",
+      "scroll_target": "product-B0H3W9X3BF",
+      "full_url": "https://amazing-cool-finds.com/#product-B0H3W9X3BF"
+    },
+    "script": {
+      "title": "Unlock Your Glow with This Radiance Secret!",
+      "narration": "Does your skin feel dull and lifeless? Drunk Elephant\u2019s Bespoke Radiance Kit transforms your routine with the silky smooth Vitamin C Serum and Protini Moisturizer\u2014obsessively designed to brighten and hydrate! Get ready to glow like never before. Link is in the first comment!",
+      "hashtags": [
+        "#SkincareGoals",
+        "#GlowUp",
+        "#DrunkElephant",
+        "#BeautyHacks",
+        "#Radiance"
+      ]
+    },
+    "youtube_video_id": "YARxLDtdugQ",
+    "youtube_url": "https://youtube.com/watch?v=YARxLDtdugQ"
   }
 ]
