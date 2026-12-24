@@ -19150,5 +19150,46 @@
     "youtube_uploaded": true,
     "youtube_video_id": "YARxLDtdugQ",
     "youtube_url": "https://youtube.com/watch?v=YARxLDtdugQ"
+  },
+  {
+    "asin": "B0GSSK3LR4",
+    "title": "Peptide Face Moisturizer | Premium Skin Care, Anti-Aging Face Cream - 7 Synergy Peptides Complex, 1.7oz",
+    "price": "$55.00",
+    "rating": "0.0",
+    "reviews_count": "242",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0GSSK3LR4&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B0GSSK3LR4?tag=amazingcoolfinds-20",
+    "category": "Beauty & Glow",
+    "commission": 0.1,
+    "images": [
+      "https://m.media-amazon.com/images/I/71xl2KamTDL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71z7E8LbroL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41xsdflhNRL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41TDO-SAx9L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41aLq-rZY2L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41IBQ5GCoXL._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B0GSSK3LR4?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0GSSK3LR4",
+      "scroll_target": "product-B0GSSK3LR4",
+      "full_url": "https://amazing-cool-finds.com/#product-B0GSSK3LR4"
+    },
+    "processed_at": "2026-12-24T05:47:28.229902",
+    "script": {
+      "title": "Unlock Ageless Skin with This Secret!",
+      "narration": "Does your skin feel thirsty and tired? Meet the Peptide Face Moisturizer! Packed with 7 synergy peptides, it transforms your complexion into silky smooth perfection. This premium cream is the secret to youthful, glowing skin. Link is in the first comment!",
+      "hashtags": [
+        "#SkincareGoals",
+        "#AntiAging",
+        "#GlowUp",
+        "#BeautyHacks"
+      ]
+    },
+    "voice_path": "assets/B0GSSK3LR4_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "7d-8zuGaASA",
+    "youtube_url": "https://youtube.com/watch?v=7d-8zuGaASA"
   }
 ]
