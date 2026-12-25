@@ -19276,5 +19276,47 @@
     "youtube_uploaded": true,
     "youtube_video_id": "Cj5BKXYqXks",
     "youtube_url": "https://youtube.com/watch?v=Cj5BKXYqXks"
+  },
+  {
+    "asin": "B0FJJSVVGV",
+    "title": "OSEA Bodycare Bestsellers, 4-Piece Travel-friendly Set, Intense Hydration",
+    "price": "$48.00",
+    "rating": "0.0",
+    "reviews_count": "370",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0FJJSVVGV&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B0FJJSVVGV?tag=amazingcoolfinds-20",
+    "category": "Beauty & Glow",
+    "commission": 0.1,
+    "images": [
+      "https://m.media-amazon.com/images/I/31nyMeK7rhL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31RV-3PToHL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41RyQlt+AYL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31Y8cVak9tL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61CT574RltL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/619U7kIry1L._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B0FJJSVVGV?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0FJJSVVGV",
+      "scroll_target": "product-B0FJJSVVGV",
+      "full_url": "https://amazing-cool-finds.com/#product-B0FJJSVVGV"
+    },
+    "processed_at": "2026-12-25T18:40:04.559250",
+    "script": {
+      "title": "Unlock Your Best Skin Yet!",
+      "narration": "Does dry skin drive you crazy? Meet OSEA\u2019s 4-Piece Travel Set! Packed with intense hydration, these luxuriously silky products transform your skin into a glowing masterpiece. Perfectly designed for on-the-go beauty! Link is in the first comment!",
+      "hashtags": [
+        "#OSEABodycare",
+        "#SkincareRoutine",
+        "#BeautyOnTheGo",
+        "#GlowUp",
+        "#TravelEssentials"
+      ]
+    },
+    "voice_path": "assets/B0FJJSVVGV_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "XTHdgDVkwTs",
+    "youtube_url": "https://youtube.com/watch?v=XTHdgDVkwTs"
   }
 ]
