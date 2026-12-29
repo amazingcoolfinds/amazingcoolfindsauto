@@ -19621,5 +19621,46 @@
     "youtube_uploaded": true,
     "youtube_video_id": "CQy2SWF1VNk",
     "youtube_url": "https://youtube.com/watch?v=CQy2SWF1VNk"
+  },
+  {
+    "asin": "B0CT5HNYDP",
+    "title": "Lattafa Niche Emarati - Lujain for Unisex - 3.4 oz EDP Spray",
+    "price": "$51.17",
+    "rating": "0.0",
+    "reviews_count": "36",
+    "is_prime": false,
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0CT5HNYDP&MarketPlace=US&ID=AsinImage",
+    "affiliate_url": "https://www.amazon.com/dp/B0CT5HNYDP?tag=amazingcoolfinds-20",
+    "category": "Beauty & Glow",
+    "commission": 0.1,
+    "images": [
+      "https://m.media-amazon.com/images/I/41vmu3JhgkL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31vdQ6YDekL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/415Z2D8Q+0L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41yvYuJj+rL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31PzDTQL4eL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41+AiUMrYLL._SL1500_.jpg"
+    ],
+    "url": "https://www.amazon.com/dp/B0CT5HNYDP?tag=amazingcoolfinds-20",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B0CT5HNYDP",
+      "scroll_target": "product-B0CT5HNYDP",
+      "full_url": "https://amazing-cool-finds.com/#product-B0CT5HNYDP"
+    },
+    "processed_at": "2026-12-29T19:51:12.536116",
+    "script": {
+      "title": "Unlock the Secret to Timeless Elegance!",
+      "narration": "Does your fragrance collection feel incomplete? Lattafa Niche Emarati - Lujain is a game changer! This unisex EDP offers a luxurious scent that lingers, transforming everyday moments into unforgettable memories. Experience opulence like never before! Link is in the first comment!",
+      "hashtags": [
+        "#FragranceGoals",
+        "#LattafaLove",
+        "#ScentOfLuxury",
+        "#UnisexPerfume"
+      ]
+    },
+    "voice_path": "assets/B0CT5HNYDP_voice.wav",
+    "youtube_uploaded": true,
+    "youtube_video_id": "RDkaUBlZ654",
+    "youtube_url": "https://youtube.com/watch?v=RDkaUBlZ654"
   }
 ]
