@@ -1,43 +1,5 @@
 [
   {
-    "asin": "B0HCP7DMHC",
-    "title": "CLARINS Extra-Firming Anti-Aging Firming Day Moisturizer",
-    "price": "$196.00",
-    "rating": "0.0",
-    "reviews_count": "0",
-    "category": "Beauty & Glow",
-    "images": [
-      "https://m.media-amazon.com/images/I/71yg67-NGvL._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/71tm+e41RCL._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/71P5YqSdDYL._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/71ux2ReBKxL._SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/61JZkpZT6ML._SX522_.jpg",
-      "https://m.media-amazon.com/images/I/61JZkpZT6ML._SL1200_.jpg"
-    ],
-    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B0HCP7DMHC&MarketPlace=US&ID=AsinImage",
-    "bullets": [],
-    "affiliate_url": "https://www.amazon.com/dp/B0HCP7DMHC?tag=amazingcoolfinds-20",
-    "processed_at": "2026-11-15T06:01:10.776193",
-    "website_link": {
-      "link": "https://amazing-cool-finds.com/#product-B0HCP7DMHC",
-      "scroll_target": "product-B0HCP7DMHC",
-      "full_url": "https://amazing-cool-finds.com/#product-B0HCP7DMHC"
-    },
-    "script": {
-      "title": "Unlock Radiance with This Game-Changer!",
-      "narration": "Does your skin feel like it's losing its glow? The CLARINS Extra-Firming Day Moisturizer transforms your routine with its silky smooth texture and powerful anti-aging formula. Say goodbye to dullness and hello to youthful radiance! Link is in the first comment!",
-      "hashtags": [
-        "#BeautyHack",
-        "#GlowUp",
-        "#SkincareRoutine",
-        "#AntiAging",
-        "#Clarins"
-      ]
-    },
-    "youtube_video_id": "rYJF9U5YJf0",
-    "youtube_url": "https://youtube.com/watch?v=rYJF9U5YJf0"
-  },
-  {
     "asin": "B01N4GM79J",
     "title": "Montale Starry Nights Eau de Parfum 100ml / 3.4 fl oz \u2013 Warm Amber Citrus Fragrance",
     "price": "$138.23",
@@ -3775,5 +3737,43 @@
     },
     "youtube_video_id": "Ci8dTtppTbo",
     "youtube_url": "https://youtube.com/watch?v=Ci8dTtppTbo"
+  },
+  {
+    "asin": "B00FU6QX96",
+    "title": "IMAGE Skincare, VITAL C Hydrating Face Serum",
+    "price": "$91.00",
+    "rating": "0.0",
+    "reviews_count": "2783",
+    "category": "Beauty & Glow",
+    "images": [
+      "https://m.media-amazon.com/images/I/61svaY7pRWL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/619C9Y-04fL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/31e55P8en+L._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/519aaa2S6VL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41yIX+Mx5WL._SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/41FIrV3TNXL._SL1500_.jpg"
+    ],
+    "image_url": "https://ws-na.amazon-adsystem.com/widgets/q?_encoding=UTF8&Format=_SL600_&ASIN=B00FU6QX96&MarketPlace=US&ID=AsinImage",
+    "bullets": [],
+    "affiliate_url": "https://www.amazon.com/dp/B00FU6QX96?tag=amazingcoolfinds-20",
+    "processed_at": "2026-12-31T05:57:47.467656",
+    "website_link": {
+      "link": "https://amazing-cool-finds.com/#product-B00FU6QX96",
+      "scroll_target": "product-B00FU6QX96",
+      "full_url": "https://amazing-cool-finds.com/#product-B00FU6QX96"
+    },
+    "script": {
+      "title": "The Secret to Radiant Skin Revealed!",
+      "narration": "Does your skin feel dry and dull? Meet IMAGE Skincare's VITAL C Hydrating Face Serum! This silky smooth serum bursts with antioxidants, transforming your skin into a radiant canvas. It's obsessively designed for hydration and glow. Link is in the first comment!",
+      "hashtags": [
+        "#SkincareRoutine",
+        "#GlowingSkin",
+        "#BeautyEssentials",
+        "#SkinGoals",
+        "#Hydration"
+      ]
+    },
+    "youtube_video_id": "2E7k2YjxqJg",
+    "youtube_url": "https://youtube.com/watch?v=2E7k2YjxqJg"
   }
 ]
